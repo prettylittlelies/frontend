@@ -1,0 +1,18 @@
+{
+  "minify": true,
+  "jsc": {
+    "minify": {
+      "compress": {
+        "dead_code": true,
+        "drop_console": true,
+        "passes": 3
+      },
+      "mangle": {
+        "toplevel": true,
+        "keep_classnames": false,
+        "keep_fnames": false
+      }
+    },
+    "target": "es2022"
+  }
+}
